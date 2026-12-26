@@ -1,0 +1,15 @@
+{
+  "title": "Companion data for \"Vision-Language-Action Models: A Survey of Foundations, Architectures, Data, Efficiency, and Open Challenges\"",
+  "upload_type": "dataset",
+  "description": "Companion data for the survey \"Vision-Language-Action Models: A Survey of Foundations, Architectures, Data, Efficiency, and Open Challenges\". The CSV files hold the search log, the coded comparison with earlier surveys, the placement of 38 vision-language-action systems on four axes, the reported benchmark results and inference costs, the verified references, and the source excerpt behind every quantitative claim and table cell. The data cover work up to 30 April 2026.",
+  "creators": [
+    {"name": "Rafe, Amir", "affiliation": "Civil Engineering, Texas State University", "orcid": "0000-0002-4089-2088"},
+    {"name": "Jamshidi, Iman", "affiliation": "Civil Engineering, Texas State University", "orcid": "0009-0000-5949-8833"},
+    {"name": "Chhetri, Gaurab", "affiliation": "Computer Science, Texas State University", "orcid": "0009-0000-0124-4814"},
+    {"name": "Yadav, Radha Kumari", "affiliation": "Computer Science, Texas State University", "orcid": "0009-0003-0976-7486"},
+    {"name": "Das, Subasish", "affiliation": "Civil Engineering, Texas State University", "orcid": "0000-0002-1671-2753"}
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["vision-language-action models", "embodied AI", "robot learning", "survey"],
+  "access_right": "open"
+}
