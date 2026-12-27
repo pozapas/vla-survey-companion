@@ -3,6 +3,7 @@
 # 🦾 VLA Survey Companion
 ### *Vision-language-action models placed on four axes by written decision rules, with the evidence behind every cell*
 
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25668853-blue.svg?style=flat-square)](https://doi.org/10.5281/zenodo.25668853)
 [![Code MIT](https://img.shields.io/badge/Code-MIT-yellow.svg?style=flat-square)](LICENSE)
 [![Data CC BY 4.0](https://img.shields.io/badge/Data-CC%20BY%204.0-lightgrey.svg?style=flat-square)](DATA_LICENSE.md)
 [![Systems](https://img.shields.io/badge/Systems%20placed-38-orange.svg?style=flat-square)](#-the-38-placed-systems)
@@ -171,7 +172,7 @@ New systems are welcome when they meet the entry rule above. See [CONTRIBUTING.m
 
 ## 📝 How to cite
 
-Citation details will be added here once the survey completes peer review.
+The data are archived on Zenodo at https://doi.org/10.5281/zenodo.25668853, a DOI that always points to the latest version. Citation details for the survey will be added here once it completes peer review.
 
 ## 📜 License
 
